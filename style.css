@@ -369,7 +369,16 @@ header.header.navbar_fixed nav ul.navbar-nav li a{
     bottom:20px;
     opacity: 1;
 }
-.portfolio-grid .col-md-6 .inner-row .grid-item {
+.portfolio-grid .col-md-6 .inner-row > .col-md-6{
+    padding:0 15px;
+}
+.portfolio-grid .col-md-6 .inner-row > .col-md-6:first-child{
+    padding-left: 0;
+}
+.portfolio-grid .col-md-6 .inner-row > .col-md-6:last-child{
+    padding-right: 0;
+}
+/* .portfolio-grid .col-md-6 .inner-row .grid-item {
     padding: 0 15px;
 }
 .portfolio-grid .col-md-6 .inner-row .grid-item:first-child {
@@ -378,6 +387,7 @@ header.header.navbar_fixed nav ul.navbar-nav li a{
 .portfolio-grid .col-md-6 .inner-row .grid-item:last-child {
     padding-right: 0;
 }
+    */
 /* .portfolio-grid{
     display: grid;
     grid-template-areas:
